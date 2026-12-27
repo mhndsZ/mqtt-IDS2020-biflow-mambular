@@ -1,8 +1,6 @@
 # MQTT Tabanlı IoT Ağlarında Saldırı Tespiti: Mambular ve Tablosal Ensemble Yöntemlerinin Karşılaştırılması
 
-## Proje Hakkında
-
-Bu proje, MQTT tabanlı Nesnelerin İnterneti (IoT) ağlarında sınıf dengesizliği altında çok sınıflı saldırı tespitini incelemektedir. Çalışmada, Mamba mimarisini tablosal veriye uyarlayan **Mambular** modeli; geleneksel bir karar ağacı ve tablosal ensemble yöntemleri olan **Decision Tree, XGBoost ve CatBoost** ile karşılaştırılmıştır.
+Bu çalışmada, MQTT tabanlı Nesnelerin İnterneti (IoT) ağlarında sınıf dengesizliği altında çok sınıflı saldırı tespitini incelemektedir. Çalışmada, Mamba mimarisini tablosal veriye uyarlayan **Mambular** modeli; geleneksel bir karar ağacı ve tablosal ensemble yöntemleri olan **Decision Tree, XGBoost ve CatBoost** ile karşılaştırılmıştır.
 
 Araştırmanın temel amacı, bu modellerin saldırı sınıflarını ayırt etme başarımını ve hesaplama maliyetlerini aynı veri kümesi ve grup tabanlı değerlendirme protokolü altında incelemektir.
 
